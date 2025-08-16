@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    float rate = 3.7f;
+    int count = 5;
+    char letter = 'z';
+    int userInput;
+
+    double smallNumber = 4.56e-10;
+
+    for (int index = 0; index < count; index++) {
+        printf("Current index is: %d\n", index);
+        printf("Please enter an integer: ");
+        scanf("%d", &userInput);
+
+        int result = userInput * 2;
+        printf("Twice your input is: %d\n\n", result);
+    }
+
+    return 0;
+}
